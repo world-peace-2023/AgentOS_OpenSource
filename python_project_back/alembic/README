@@ -1,0 +1,9 @@
+Alembic migration environment.
+
+Common commands:
+
+    alembic revision --autogenerate -m "message"
+    alembic upgrade head
+    alembic current
+
+The runtime database URL is loaded from core.settings.

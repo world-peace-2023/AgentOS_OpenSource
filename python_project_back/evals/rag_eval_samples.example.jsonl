@@ -1,0 +1,2 @@
+{"id":"demo-001","question":"数据挖掘有哪些常见方法？","kb_id":1,"expected_keywords":["数据挖掘","分类","聚类"],"expected_file_ids":[],"expected_chunk_ids":[],"expected_answer_keywords":["分类","聚类"]}
+{"id":"demo-002","question":"请总结知识库里的核心结论","kb_id":1,"expected_keywords":["结论"],"expected_file_ids":[],"expected_chunk_ids":[],"expected_answer_keywords":["结论"]}
