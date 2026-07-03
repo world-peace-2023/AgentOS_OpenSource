@@ -4,6 +4,37 @@ AgentOS Data Intelligence 是一个面向企业知识与数据分析场景的 AI
 
 这个仓库是开源整理版，不包含真实密钥、本地依赖、构建产物、本地模型文件、上传文件或运行缓存。
 
+## 界面预览
+
+> 截图文件位于仓库的 `images/` 目录，GitHub 会自动渲染以下相对路径图片。
+
+<table>
+  <tr>
+    <td width="50%"><img src="./images/32e0e65848191336bb891fdb3003db88.png" alt="AgentOS 界面预览 1" /></td>
+    <td width="50%"><img src="./images/3a1c692263d5051410ce0975ce00eb13.png" alt="AgentOS 界面预览 2" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./images/426dae6330b782e38b8a6f5136ab0806.png" alt="AgentOS 界面预览 3" /></td>
+    <td width="50%"><img src="./images/474bb1bd5944534e695cf7b6cbc444a1.png" alt="AgentOS 界面预览 4" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./images/6c42d2177d6764f1aba7f0a36ed358d4.png" alt="AgentOS 界面预览 5" /></td>
+    <td width="50%"><img src="./images/7b44fb626744668ff44d592b723af79e.png" alt="AgentOS 界面预览 6" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./images/833b991a70c3f79fb5983e842882e4d2.png" alt="AgentOS 界面预览 7" /></td>
+    <td width="50%"><img src="./images/868a8a56f3a78c6c7153c8c8fa8900d0.png" alt="AgentOS 界面预览 8" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./images/942091cb60a1b477b88e7b71e4237bbc.png" alt="AgentOS 界面预览 9" /></td>
+    <td width="50%"><img src="./images/d74520f3310d4a6d67e4896cffa8db32.png" alt="AgentOS 界面预览 10" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./images/eb0e8985f4eed716dd9bd2aa5e699f31.png" alt="AgentOS 界面预览 11" /></td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
 ## 功能
 
 - 统一智能问答：根据问题自动判断是否需要 RAG、Wiki、Text2SQL 或普通对话能力。
